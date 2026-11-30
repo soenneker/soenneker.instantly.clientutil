@@ -49,6 +49,6 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.HttpClients.LoggingHandler" Version="11.0.293" />
         <PackageReference Include="Soenneker.Instantly.OpenApiClient" Version="11.0.392" />
-        <PackageReference Include="Soenneker.Instantly.Client" Version="11.0.2010" />
+        <PackageReference Include="Soenneker.Instantly.Client" Version="11.0.2011" />
     </ItemGroup>
 </Project>
