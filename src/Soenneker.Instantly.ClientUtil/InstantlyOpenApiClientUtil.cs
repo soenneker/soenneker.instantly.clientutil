@@ -36,7 +36,8 @@ public sealed class InstantlyOpenApiClientUtil : IInstantlyOpenApiClientUtil, ID
         _logger = logger;
 
         // Method group → no closure allocation
-        _client = new AsyncSingleton<InstantlyOpenApiClient>(CreateClient);
+        _client = new AsyncSingleton<InstantlyOpenApiClient>(this,
+            static (state, token) => ((InstantlyOpenApiClientUtil)state).CreateClient(token));
     }
 
     private async ValueTask<InstantlyOpenApiClient> CreateClient(CancellationToken token)
